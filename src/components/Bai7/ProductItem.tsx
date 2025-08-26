@@ -1,4 +1,5 @@
-import React, { Component } from "react";
+import { Component } from "react";
+import "./CssBai7/ProductList.css";
 
 interface ProductItemProps {
   name: string;

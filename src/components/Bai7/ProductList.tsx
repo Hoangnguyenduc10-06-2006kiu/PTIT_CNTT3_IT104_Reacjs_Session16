@@ -1,6 +1,7 @@
 
-import React, { Component } from "react";
+import { Component } from "react";
 import ProductItem from "./ProductItem";
+import "./CssBai7/ProductList.css";
 
 class ProductList extends Component {
   render() {

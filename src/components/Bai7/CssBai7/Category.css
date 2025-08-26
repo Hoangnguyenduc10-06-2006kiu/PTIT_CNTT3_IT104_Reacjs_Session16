@@ -1,0 +1,21 @@
+.category-menu-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2e2e2e;
+  padding: 8px 160px;
+}
+
+.category-items-header {
+  display: flex;
+  gap: 90px;
+}
+
+.category-item-header {
+  display: flex;
+  align-items: center;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  gap: 8px;
+}
